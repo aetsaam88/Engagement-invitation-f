@@ -7,7 +7,7 @@ const CONFIG = {
   eventName: "Engagement Ceremony",
   first: "Moiz",
   second: "Malaika",
-  host: "Malaika & Family",
+  host: "Moiz & Family",
   dateShort: "13 · 12 · 2026",
   dayName: "Sunday",
   dateLong: "Sunday, December 13, 2026",
